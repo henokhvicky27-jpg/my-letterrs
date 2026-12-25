@@ -1,0 +1,81 @@
+
+<script>
+
+/* YOUR CHRISTMAS LETTER */
+
+const letter = `merry xmas ! 🤶
+
+n sya tau ni macam tiba ii but i feel like it’s time for me to tell you something i’ve kept to myself for quite a long time.
+
+took me until now to find the courage to kasitau kamu sbb nda mau ruin our friendship… well n i think tau suda kamu apa saya mau cakap, so i won’t make it too obvious hahaha yolo.
+
+i’ve liked you since tahun 3 and i guess those feelings stayed longer than i expected lol until kmuu ada suda gelpren idk around form 4 or 5.
+
+Jadi situ ler sya start belajar keep moving forward haaa gituu.
+
+dan kalo kamu tertanya knapa baru skrang mau kasitau, its bcs i’ve spent years holding on to a feeling that i knew mmg takkan kemana ii n i just wanted to be honest with myself and finally let it out.
+
+I don’t want to be delusional oso like idk man …not expect anything from you dho, n i’m not telling u this to change anything antara kiter, n we still can be remain as a friend.
+
+i just thought it was something worth saying before leaving it in the past, before 2026 ends …
+
+maybe we are meant to meet but not to be.
+
+sya harap ur journey growing in God continues n full of blessings too. semoga tahun depan menjadi tahun berkat kamu n semua yg kmu mau terjadi. may God continue to guide u in everything you do.
+
+anyway, saya rasa itu ja kot n if kmu nda mau balas ni pun i is okay jerr hoho.
+
+i know, take ur time n if kamu mau ignore saya pun okay jer .. saya pun respect ur pilihan n xmau kmu rasa tak selesa sbb ni.
+
+sya juga faham if things may not be the same on your side, and that’s completely okayyy bang.
+
+its just mau kasitau kmu jer while still respecting ur feelings n boundaries.
+
+n don’t worry im not forcing you anything it’s just luahan dari hati haa gitu.
+
+and merry christmas, God bless u . 🎄`;
+
+
+/* OPEN LETTER */
+
+function openLetter() {
+
+    document.getElementById("intro").style.display = "none";
+
+    const container = document.getElementById("letterContainer");
+    container.style.display = "flex";
+
+    const message = document.getElementById("message");
+    const cursor = document.getElementById("cursor");
+
+    message.textContent = letter;
+
+    cursor.style.display = "none";
+
+}
+
+
+/* FALLING SNOW */
+
+function createSnow() {
+
+    const snow = document.createElement("div");
+
+    snow.className = "snowflake";
+    snow.textContent = "❄";
+
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.fontSize = (Math.random() * 10 + 10) + "px";
+    snow.style.animationDuration = (Math.random() * 5 + 5) + "s";
+
+    document.body.appendChild(snow);
+
+    setTimeout(() => {
+        snow.remove();
+    }, 10000);
+
+}
+
+setInterval(createSnow, 500);
+
+</script>
